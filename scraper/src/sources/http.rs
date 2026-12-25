@@ -11,7 +11,7 @@ const BLOCKED_TRIES: u32 = 10;
 pub fn client() -> Result<Client> {
     Ok(Client::builder()
         .timeout(Duration::from_secs(30))
-        .user_agent("Mozilla/5.0 (X11; Linux x86_64) job-scraper/0.1")
+        .user_agent("Mozilla/5.0 (X11; Linux x86_64) job-search/0.1")
         .build()?)
 }
 

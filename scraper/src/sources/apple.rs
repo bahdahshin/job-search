@@ -59,7 +59,7 @@ impl Session {
         let client = Client::builder()
             .cookie_store(true)
             .timeout(Duration::from_secs(30))
-            .user_agent("Mozilla/5.0 (X11; Linux x86_64) job-scraper/0.1")
+            .user_agent("Mozilla/5.0 (X11; Linux x86_64) job-search/0.1")
             .build()?;
         let token = fetch_token(&client).await?;
         Ok(Self { client, token: RwLock::new(token) })
