@@ -1,4 +1,4 @@
-# job-scraper
+# job-search
 
 A Rust scraper that collects job posts and stores them in Postgres (hosted on Supabase), run with Docker Compose.
 
